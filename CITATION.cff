@@ -15,3 +15,23 @@ authors:
 version: 0.1.0
 license: Apache-2.0
 date-released: 2026-10-06
+preferred-citation:
+  type: conference-paper
+  title: "Uncertainty-Guided Structural Routing and Consensus-Aware Re-Ranking for Open-Vocabulary Camouflaged Object Segmentation"
+  authors:
+    - family-names: Lee
+      given-names: Jisang
+    - family-names: Oh
+      given-names: SeoYeon
+    - family-names: Park
+      given-names: Cheoneum
+    - family-names: Jang
+      given-names: Haneol
+  collection-title: "Proceedings of the Asian Conference on Computer Vision (ACCV)"
+  conference:
+    name: "Asian Conference on Computer Vision (ACCV)"
+  year: 2026
+  month: 12
+  start: 4854
+  end: 4870
+  url: "https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Uncertainty-Guided_Structural_Routing_and_Consensus-Aware_Re-Ranking_for_Open-Vocabulary_Camouflaged_Object_ACCV_2026_paper.pdf"

@@ -11,6 +11,7 @@ Department of Computer Engineering, Hanbat National University<br>
 
 **ACCV 2026**
 
+[![Paper](https://img.shields.io/badge/Paper-ACCV%202026-1f6feb?style=flat-square)](https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Uncertainty-Guided_Structural_Routing_and_Consensus-Aware_Re-Ranking_for_Open-Vocabulary_Camouflaged_Object_ACCV_2026_paper.pdf)
 [![License](https://img.shields.io/badge/License-Apache--2.0-555555?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](#installation)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](#installation)
@@ -30,6 +31,7 @@ On OVCamo-Unseen the full pipeline is best on all six class-aware metrics. Again
 
 ## News
 
+- **2026-12** Paper published in the ACCV 2026 proceedings ([CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Uncertainty-Guided_Structural_Routing_and_Consensus-Aware_Re-Ranking_for_Open-Vocabulary_Camouflaged_Object_ACCV_2026_paper.pdf)).
 - **2026-10** Code released.
 - **2026** Paper accepted to ACCV 2026.
 
@@ -156,8 +158,10 @@ IDS-SAM/
 @inproceedings{lee2026ovcos,
   title     = {Uncertainty-Guided Structural Routing and Consensus-Aware Re-Ranking for Open-Vocabulary Camouflaged Object Segmentation},
   author    = {Lee, Jisang and Oh, SeoYeon and Park, Cheoneum and Jang, Haneol},
-  booktitle = {Asian Conference on Computer Vision},
-  year      = {2026}
+  booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+  month     = {December},
+  year      = {2026},
+  pages     = {4854--4870}
 }
 ```
 
@@ -167,4 +171,4 @@ This code builds on [Segment Anything](https://github.com/facebookresearch/segme
 
 ## License
 
-The code is released under the [Apache License 2.0](LICENSE). Upstream components keep their licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). OVCamo images in the figures remain under the dataset's CC BY-NC-SA 4.0 terms.
+The code is released under the [Apache License 2.0](LICENSE). Upstream components keep their licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). The figures are reproduced from the ACCV 2026 paper and are not covered by the code license; OVCamo images in them remain under the dataset's CC BY-NC-SA 4.0 terms.
